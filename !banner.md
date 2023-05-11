@@ -1,0 +1,4 @@
+- **Description:** "Sends a clan's banner"
+- **Response:** Sends the clan's banner
+- **Arguments:** clanID
+- **Aliases:** None
