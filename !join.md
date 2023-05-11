@@ -1,0 +1,4 @@
+- **Description:** "Joins a clan if it's public"
+- **Response:** Lets you join a clan as long as it's public. If it's not you'll have to get invited by soemone in the clan
+- **Arguments:** clanID
+- **Aliases:** None
