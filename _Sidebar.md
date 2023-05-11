@@ -1,4 +1,4 @@
-# Clam Wiki <img height=45 src="https://raw.githubusercontent.com/nuttmegg/Clam/main/src/assets/images/icon_transparent.png">
+# Clam Wiki
 ### [Home](https://github.com/nuttmegg/Clam/wiki)
 
 > ### General
