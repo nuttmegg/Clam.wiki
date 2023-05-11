@@ -1,3 +1,5 @@
+---
+
 # Source Code
 Most of Clam is publically available here in the github page so you can find pretty much anything you may need here in the different folders:
 - Want to see the code for commands and how they work? Check out the [commands folder](https://github.com/nuttmegg/Clam/tree/main/src/commands).
@@ -17,3 +19,5 @@ Almost all changes made are publically logged in the [UPDATE LOG.MD file](https:
 `Copyright (c) nutmeg 2023`
 
 <br>
+
+---
