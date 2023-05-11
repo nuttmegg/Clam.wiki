@@ -17,7 +17,6 @@ Almost all changes made are publically logged in the [UPDATE LOG.md](https://git
 <br>
 
 `Copyright (c) nutmeg 2023`
-
 <br>
 
 ---
