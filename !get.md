@@ -1,0 +1,4 @@
+- **Description:** "Sends a page with details about a clan"
+- **Response:** Sends a neat little embed with pages giving you info about a clan
+- **Arguments:** clanID
+- **Aliases:** None
