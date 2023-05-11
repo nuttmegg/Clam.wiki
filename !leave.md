@@ -1,0 +1,4 @@
+- **Description:** "Leaves a clan"
+- **Response:** An embed saying if you left the clan successfully or not. If not you probably weren't in the clan or you're an owner.
+- **Arguments:** clanID
+- **Aliases:** None
