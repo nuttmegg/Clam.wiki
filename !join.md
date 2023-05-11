@@ -1,4 +1,4 @@
 - **Description:** "Joins a clan if it's public"
-- **Response:** Lets you join a clan as long as it's public. If it's not you'll have to get invited by soemone in the clan
+- **Response:** Sends an embed saying if it let you join or not. If not the clan is probably not public or doesn't exist.
 - **Arguments:** clanID
 - **Aliases:** None
