@@ -1,0 +1,4 @@
+- **Description:** "Sends a clan's icon"
+- **Response:** Sends the clan's icon
+- **Arguments:** clanID
+- **Aliases:** None
