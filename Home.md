@@ -4,5 +4,4 @@ A little wiki for all things Clam internally externally. If you wanna see a bett
 <br>
 
 If it exists in Clam you can probably find it here or in the things below:
-
 <br>
