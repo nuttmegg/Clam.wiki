@@ -1,0 +1,4 @@
+- **Description:** "A list of all clans in a server"
+- **Response:** A neat little embed that shows you all the clans in the server and a little thing about them. The max per page is 3 and you can use the arrow buttons to go from page to page
+- **Arguments:** (Optional command)
+- **Aliases:** !view
