@@ -7,5 +7,6 @@ A little wiki for all things Clam internally externally. If you wanna see a bett
 If it exists in Clam you can probably find it here or in the footer below
 
 <br>
+<br>
 
 ---
