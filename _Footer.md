@@ -7,8 +7,6 @@ Most of Clam is publically available here in the github page so you can find pre
 - Want to see what makes the bot run and the different configurations and assets used? Check out the [config folder](https://github.com/nuttmegg/Clam/tree/main/config).
 - Want to see how data is stored and formatted? Check out the [data folder](https://github.com/nuttmegg/Clam/tree/main/src/data).
 
-<br>
-
 # Update Logs
 Almost all changes made are publically logged in the [UPDATE LOG.MD file](https://github.com/nuttmegg/Clam/blob/main/UPDATE%20LOG.md) for you to go through.
 
