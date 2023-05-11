@@ -1,0 +1,4 @@
+- **Description:** "Invites a user to a clan"
+- **Response:** Sends the user given a little embed with buttons asking if they accept or decline the invite if they accept then they get added to the clan if not it just doesn't
+- **Arguments:** user, clanID
+- **Aliases:** !inv
