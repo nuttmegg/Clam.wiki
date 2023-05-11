@@ -1,6 +1,6 @@
 ---
 # Clam Wiki
-A little wiki for all things Clam internally externally. If you wanna see a better description of how commands work then you can come here and see some examples and stuff for you to better understand how they work.
+A little wiki for all things Clam internally and externally. If you wanna see a better description of how commands work then you can come here and see some examples and stuff for you to better understand how they work.
 
 <br>
 
