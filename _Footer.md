@@ -11,7 +11,7 @@ Most of Clam is publically available here in the github page so you can find pre
 <br>
 
 # Update Logs
-Almost all changes made are publically logged in the [UPDATE LOG.MD file](https://github.com/nuttmegg/Clam/blob/main/UPDATE%20LOG.md) for you to go through.
+Almost all changes made are publically logged in the [UPDATE LOG.md](https://github.com/nuttmegg/Clam/blob/main/UPDATE%20LOG.md) file for you to go through.
 
 <br>
 <br>
