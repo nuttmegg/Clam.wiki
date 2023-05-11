@@ -8,7 +8,7 @@ If it exists in Clam you can probably find it here or in the footer below
 
 <br>
 
-![banner](https://raw.githubusercontent.com/nuttmegg/Clam/main/src/assets/images/banner.png)
+<img height=400 src="https://raw.githubusercontent.com/nuttmegg/Clam/main/src/assets/images/banner.png">
 
 <br>
 <br>
